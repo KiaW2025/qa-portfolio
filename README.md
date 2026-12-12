@@ -27,4 +27,4 @@ This sample documents a ZAP scan of the Testfire demo application. ZAP reported 
 | Low | 4 |
 | Informational | 2 |
 
-[Download the redacted ZAP HTML report](zap-report/2026-06-14-ZAP-Report-.html) and open it in a browser to view the full report.
+
