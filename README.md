@@ -1,6 +1,6 @@
 # QA Portfolio
 
-This portfolio brings together nine hands-on software quality assurance assignments. They show how I approach browser compatibility, web and mobile UI automation, API validation, performance testing, and static code analysis.
+This portfolio brings together nine hands-on software quality assurance assignments. They show how I approach browser compatibility, web and mobile UI automation, API validation, performance testing, and static code analysis. It also shows a sample manual test with several test cases.
 
 Each assignment is a standalone project with its own setup and entry point. Open a project below for its source files, coverage details, and available run instructions.
 
