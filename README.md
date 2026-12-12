@@ -1,6 +1,6 @@
 # QA Portfolio
 
-This portfolio brings together nine hands-on software quality assurance assignments. They show how I approach browser compatibility, web and mobile UI automation, API validation, performance testing, and static code analysis. It also shows a sample manual test with several test cases.
+This portfolio brings together nine hands-on software quality assurance assignments. They show how I approach browser compatibility, web and mobile UI automation, API validation, performance testing, and static code analysis. The portfolio also includes a sample manual test suite.
 
 Each assignment is a standalone project with its own setup and entry point. Open a project below for its source files, coverage details, and available run instructions.
 
@@ -15,6 +15,10 @@ Each assignment is a standalone project with its own setup and entry point. Open
 | [API testing with Postman](postman-api-testing-new/postman-crud/README.md) | Includes a Spring Boot user API backed by an in-memory H2 database. Demonstrates how to test create, read, update, and delete operations in Postman and verify HTTP responses and follow-up reads. |
 | [API automation with REST Assured](rest-assured-project-new/README.md) | Uses REST Assured and TestNG to send GET, POST, PUT, and DELETE requests to JSONPlaceholder and check status codes and selected response fields. |
 | [Static code analysis with SonarQube](sonarqube-project-new/README.md) | Uses SonarScanner to analyze sample Java code with intentional issues and shows how to review findings in SonarQube and VS Code. |
+
+## Sample manual test suite
+
+The sample manual test suite demonstrates how I document manual test cases, including test objectives, priorities, preconditions, test data, steps, and expected results. The suite also provides fields for recording test outcomes and pass/fail status.
 
 ## ZAP security testing sample
 
