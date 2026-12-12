@@ -1,0 +1,7 @@
+# Local MySLT credentials
+/myslt.local.properties
+
+# Generated artifacts that can contain account data
+/screenshots/
+/target/
+/test-output/

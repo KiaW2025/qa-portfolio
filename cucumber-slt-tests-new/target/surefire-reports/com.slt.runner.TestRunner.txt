@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.slt.runner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 115.4 s -- in com.slt.runner.TestRunner

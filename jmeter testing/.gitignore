@@ -1,0 +1,4 @@
+/jmeter-secrets.properties
+*.jtl
+jmeter.log
+/jmeter-report/

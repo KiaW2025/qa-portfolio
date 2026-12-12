@@ -1,0 +1,12 @@
+# Maven build output and test reports
+/target/
+/test-output/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+/secrets/
+/settings.xml
+*.local.properties
+*.local.xml

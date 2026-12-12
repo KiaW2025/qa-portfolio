@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Facebook Automation Suite">
+    <test name="Facebook Tests">
+        <classes>
+            <class name="FacebookLoginTests"/>
+            <class name="FacebookSignupTests"/>
+        </classes>
+    </test>
+</suite>

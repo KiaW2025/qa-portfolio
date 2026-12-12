@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="REST Assured Test Suite">
+    <test name="API Tests">
+        <classes>
+            <class name="apitest.getRequest"/>
+            <class name="apitest.postRequest"/>
+            <class name="apitest.putRequest"/>
+            <class name="apitest.deletePost"/>
+        </classes>
+    </test>
+</suite>

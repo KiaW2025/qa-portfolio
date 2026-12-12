@@ -1,0 +1,53 @@
+{
+  "devices": {
+    "mocha": "",
+    "smoke": "",
+    "wdio": ""
+  },
+  "mocha": {
+    "registration": {
+      "firstName": "",
+      "mobileNumber": "",
+      "password": ""
+    },
+    "login": {
+      "username": "",
+      "password": ""
+    }
+  },
+  "wdio": {
+    "registration": {
+      "fullName": "",
+      "mobileNumber": "",
+      "email": ""
+    },
+    "login": {
+      "username": "",
+      "password": ""
+    },
+    "profile": {
+      "firstName": "",
+      "lastName": ""
+    },
+    "connectionRequest": {
+      "recipientNumber": ""
+    },
+    "payment": {
+      "cardNumber": "",
+      "expiry": "",
+      "cvv": ""
+    },
+    "lteRequest": {
+      "firstName": "",
+      "lastName": "",
+      "mobileNumber": "",
+      "nic": ""
+    },
+    "megalineRequest": {
+      "firstName": "",
+      "lastName": "",
+      "mobileNumber": "",
+      "nic": ""
+    }
+  }
+}

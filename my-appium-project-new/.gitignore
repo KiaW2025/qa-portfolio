@@ -1,0 +1,7 @@
+# Local test data and captured app screens
+/appium.local.json
+screenshots/
+
+# Installed dependencies and tool logs
+node_modules/
+*.log

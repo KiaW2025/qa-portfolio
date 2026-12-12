@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="114.468" tests="17" skipped="0" failures="0" errors="0">
+<testcase classname="Bill Management" name="View current bill" time="72.34">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Bill" section..............................................passed
+Then I should see my current bill amount....................................passed
+And I should see the billing period.........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bill Management" name="View bill summary" time="0.316">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Bill" section..............................................passed
+Then I should see a summary of charges......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bill Management" name="View bill history" time="1.799">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Bill" section..............................................passed
+And I go to Bill History....................................................passed
+Then I should see a list of previous bills..................................passed
+And I should see bill amounts for each month................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Bill Management" name="View bill payment options" time="0.568">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Bill" section..............................................passed
+And I go to payment options.................................................passed
+Then I should be on the Bill Methods tab....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Broadband Management" name="View broadband plan details" time="0.579">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Broadband" section.........................................passed
+Then I should see my broadband plan name....................................passed
+And I should see my broadband speed.........................................passed
+And I should see my monthly data allowance..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Broadband Management" name="Open broadband daily usage page" time="0.644">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Broadband" section.........................................passed
+And I go to Broadband usage page............................................passed
+Then I should be on the "/boardBand/dailyUsage" page........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Broadband Management" name="View broadband purchase history" time="1.002">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Broadband" section.........................................passed
+And I go to Broadband billing history.......................................passed
+Then I should see broadband purchase history................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Broadband Management" name="Check broadband connection status" time="0.349">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Broadband" section.........................................passed
+Then I should see the connection is active..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Complaint Navigation" name="Open complaints page" time="0.348">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Complaints" section........................................passed
+Then I should be on the "/complaints" page..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Functionality" name="Successful login with valid credentials" time="9.312">
+<system-out><![CDATA[
+Given I am on the MySLT login page..........................................passed
+When I enter valid username and password....................................passed
+And I click the login button................................................passed
+Then I should see the dashboard page........................................passed
+And I should see my account information.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Functionality" name="Login with invalid credentials" time="14.733">
+<system-out><![CDATA[
+Given I am on the MySLT login page..........................................passed
+When I enter invalid username and password..................................passed
+And I click the login button................................................passed
+Then I should see an error message..........................................passed
+And I should remain on the login page.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Functionality" name="Login with empty username" time="0.793">
+<system-out><![CDATA[
+Given I am on the MySLT login page..........................................passed
+When I leave username empty and enter password..............................passed
+And I click the login button................................................passed
+Then I should see a validation error for username...........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Functionality" name="Login with empty password" time="0.778">
+<system-out><![CDATA[
+Given I am on the MySLT login page..........................................passed
+When I enter username and leave password empty..............................passed
+And I click the login button................................................passed
+Then I should see a validation error for password...........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Mobile Navigation" name="Open mobile page" time="7.859">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Mobile" section............................................passed
+Then I should be on the "/mobile" page......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="PEOTV Navigation" name="Open PEOTV page" time="0.433">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "PEOTV" section.............................................passed
+Then I should be on the "/peoTV" page.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Promotion Navigation" name="Open promotions page" time="0.348">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Promotion" section.........................................passed
+Then I should be on the "/promotion" page...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Voice Navigation" name="Open voice page" time="0.398">
+<system-out><![CDATA[
+Given I am logged into MySLT portal.........................................passed
+When I open the "Voice" section.............................................passed
+Then I should be on the "/voice" page.......................................passed
+]]></system-out>
+</testcase>
+</testsuite>
