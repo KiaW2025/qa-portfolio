@@ -15,3 +15,16 @@ Each assignment is a standalone project with its own setup and entry point. Open
 | [API testing with Postman](postman-api-testing-new/postman-crud/README.md) | Includes a Spring Boot user API backed by an in-memory H2 database. Demonstrates how to test create, read, update, and delete operations in Postman and verify HTTP responses and follow-up reads. |
 | [API automation with REST Assured](rest-assured-project-new/README.md) | Uses REST Assured and TestNG to send GET, POST, PUT, and DELETE requests to JSONPlaceholder and check status codes and selected response fields. |
 | [Static code analysis with SonarQube](sonarqube-project-new/README.md) | Uses SonarScanner to analyze sample Java code with intentional issues and shows how to review findings in SonarQube and VS Code. |
+
+## ZAP security testing sample
+
+This sample documents a ZAP scan of the Testfire demo application. ZAP reported 10 alert types across three risk levels.
+
+| Risk | Alert types |
+| --- | ---: |
+| High | 0 |
+| Medium | 4 |
+| Low | 4 |
+| Informational | 2 |
+
+[Download the redacted ZAP HTML report](zap-report/2026-06-14-ZAP-Report-.html) and open it in a browser to view the full report.
